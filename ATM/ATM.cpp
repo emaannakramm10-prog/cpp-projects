@@ -51,5 +51,7 @@ int main(){
     int user_pin;
     int pin = 4132;
     int balance = 7240;
+    cout<<"\nenter your pin: ";
+	cin>>user_pin;
     return 0;
 }
