@@ -69,6 +69,10 @@ int main(){
 		else if(option==5){
 				cout<<"\nExiting system, please wait...";
 		break;
+		}
+        else
+		cout<<"Invalide number";
 		}}
-    return 0;
+		else
+    cout<<"access denied, invallide pin";	
 }
