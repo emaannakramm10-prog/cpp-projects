@@ -47,6 +47,9 @@ void change_pin(int &pin){
 	cout<<"\nYour new pin is "<<pin<<endl;
 }
 int main(){
-    
+    int option = 0;
+    int user_pin;
+    int pin = 4132;
+    int balance = 7240;
     return 0;
 }
