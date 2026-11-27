@@ -53,5 +53,22 @@ int main(){
     int balance = 7240;
     cout<<"\nenter your pin: ";
 	cin>>user_pin;
+    if(user_pin==pin)
+{	
+	while(option!=5){
+    	display();
+    	cin>>option;
+		if(option==1)
+		check_balance( balance);
+		else if(option == 2)
+		deposit(balance);
+		else if (option==3)
+		withdraw(balance);
+		else if(option==4)
+		change_pin(pin);
+		else if(option==5){
+				cout<<"\nExiting system, please wait...";
+		break;
+		}}
     return 0;
 }
