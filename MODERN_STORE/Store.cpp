@@ -27,6 +27,32 @@ void deposit(int &balance)
     balance = final;
     cout << "\nYour final balance is: " << balance << " rupees\n";
 }
+void withdraw(int &balance)
+{
+    int sub, final;
+    cout << "\nYour current balance is: " << balance << " rupees";
+    cout << "\nInput the amount of money you want to withdraw: ";
+    cin >> sub;
+    if (balance >= sub)
+    {
+        final = balance - sub;
+        balance = final;
+        cout << "\nYour final balance is: " << balance << " rupees\n";
+    }
+    else
+        cout << "\nInsufficient balance. \n";
+}
+
+void change_pin(int &pin)
+{
+
+    int new_pin;
+    cout << "\nYour current pin is " << pin;
+    cout << "\nInput your new PIN";
+    cin >> new_pin;
+    pin = new_pin;
+    cout << "\nYour new pin is " << pin << endl;
+}
 int main(){
     
     return 0;
