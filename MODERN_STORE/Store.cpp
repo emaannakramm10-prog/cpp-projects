@@ -25,3 +25,26 @@ if(total>=1500)
 return total*0.9;
 return total;
 }
+int main(){
+int option,amt;
+double total=0;
+char choice='y';
+while(choice=='y'||choice=='Y'){
+display();
+cout<<"\nSelect an option: ";
+cin>>option;
+cout<<"Select amount: ";
+cin>>amt;
+int cost=calculateCost(option,amt);
+total=total+cost;
+if(option==1)
+cout<<"Yuo selected "<<amt<<" Plain white T-shirt costing: "<<cost;
+else if(option==2)
+cout<<"Yuo selected "<<amt<<" Plain pink T-shirt costing: "<<cost;
+else if(option==3)
+cout<<"Yuo selected "<<amt<<" Plain black T-shirt costing: "<<cost;
+cout<<"\nDo you want to continue shopping? (y/n): ";
+cin>>choice;
+}
+cout<<"\nYour total after 10% discount is: "<<applyDiscount(total);
+return 0;}
