@@ -1,0 +1,41 @@
+# Modern Shopping Center 🛍️
+
+## Description
+A simple console-based shopping application developed using C++. Users can select T-shirts, enter quantities, calculate their total cost, and receive a 10% discount on purchases of Rs. 1500 or above.
+
+## Features
+- Three T-shirt options with different prices.
+- Product selection and quantity input.
+- Automatic cost calculation.
+- Multiple purchases in one session.
+- 10% discount on eligible purchases.
+
+## Products
+
+| Product | Price |
+|---|---:|
+| Plain White T-Shirt | Rs. 1000 |
+| Plain Pink T-Shirt | Rs. 2000 |
+| Plain Black T-Shirt | Rs. 3000 |
+
+## Concepts Used
+- Functions
+- If-else statements
+- While loops
+- Variables and data types
+- User input/output
+- Arithmetic operations
+
+## How to Run
+Compile using:
+```bash
+g++ main.cpp -o shopping
+```
+
+Run using:
+```bash
+.\shopping.exe
+```
+
+## Author
+Beginner-level C++ programming project.
