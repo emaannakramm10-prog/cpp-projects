@@ -55,17 +55,19 @@ void search(vector <contacts> contacts_list){
     string searching_name;
 cout<<"Enter contact's name:\n ";
 getline(cin, searching_name);
+    bool found=false;
 for(int i=0;i< contacts_list.size();i++){
     if(contacts_list[i].get_name()==searching_name){
     contacts_list[i].display_details();
+    found=true;
         break;
 }
     else
     continue;
 }
-    
-        cout<<"Not found. \n";
-    
+        if(!found)
+{            cout<<"Not found. \n";
+}    
 }
 string contacts ::get_name(){
     return  name;
