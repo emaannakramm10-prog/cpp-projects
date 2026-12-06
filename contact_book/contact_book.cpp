@@ -125,6 +125,7 @@ if(contacts_list[i].get_name()==name)
 return true;
     }
 return false;}
+void update_file( vector<contacts>& contacts_list);
 void delete_contact(vector <contacts> &contacts_list){
 string name;
 cout<<"enter a contact name: \n";
@@ -133,6 +134,7 @@ bool found=false;
 for(int i=0;i<contacts_list.size();i++){
     if(contacts_list[i].get_name()==name){
         contacts_list.erase(contacts_list.begin()+i);
+        update_file(contacts_list);
         found = true;
         break;
     }}
@@ -142,18 +144,19 @@ for(int i=0;i<contacts_list.size();i++){
     }
     else
     cout<<"contact deleted succesfully";}
-void update_file(vector <contacts> &contacts_list){
-    ofstream update("contacts.txt",ios::trunc);//delete ke ilawa sb repeat
+void update_file( vector <contacts> &contacts_list){
+    ofstream update("contacts.txt",ios::out |ios::trunc);//delete ke ilawa sb repeat
 if(update.is_open()){
-
+for(int i=0;i<contacts_list.size();i++){
+    update<<contacts_list[i].get_name()<<"|"<<contacts_list[i].get_number()<<"|"<<contacts_list[i].get_email()<<endl;
+}
 }
 else
 cout<<"file cannot be opened";
+update.close();
 }
 int main(){
    vector <contacts> contacts_list;
-//    contacts user2("Ariz omer","1234","ali@");
-//    contacts_list.push_back(user2);
     int option;
         load_contacts(contacts_list);
 
@@ -191,6 +194,7 @@ cout<<"-------------------------------------------------------------------\n";
             cout<<"\tDelete contact section\n";
 cout<<"-------------------------------------------------------------------\n";
 delete_contact(contacts_list);
+
     }
     else if(option==5)
     {
